@@ -4749,6 +4749,19 @@
       }
     },
     {
+      "displayName": "Machine Shed",
+      "locationSet": {
+        "include": ["us-ia", "us-il", "us-wi"]
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "brand": "Machine Shed",
+        "brand:wikidata": "Q143124061",
+        "cuisine": "american",
+        "name": "Machine Shed"
+      }
+    },
+ {
       "displayName": "Maggiano's Little Italy",
       "id": "maggianoslittleitaly-acf8ec",
       "locationSet": {
